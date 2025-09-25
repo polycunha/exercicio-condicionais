@@ -1,9 +1,9 @@
 let nota = 75;
 
 if(nota >= 80){
-    console.log("Nota A")
+    console.log("Nota A");
 } else if (nota >= 60){
-    console.log("Nota B")
+    console.log("Nota B");
 } else {
-    console.log(")
+    console.log("Nota C");
 }
